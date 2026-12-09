@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover and download beautiful free digital files, wallpapers, printables and more at Pixora.">
+  <meta name="theme-color" content="#173d32">
+  <title>Pixora — Free Digital Downloads</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">A little inspiration, completely free. <span>Explore the collection ↓</span></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Pixora home">pixora<span>.</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#discover">Discover</a>
+      <a href="#categories">Categories</a>
+      <a href="#about">About</a>
+    </nav>
+    <a class="header-link" href="#discover">Explore downloads <span>↗</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> THE HOME OF FREE FINDS</p>
+        <h1>Good things<br>are meant to be <em>shared.</em></h1>
+        <p class="hero-text">Discover thoughtful digital downloads, beautiful wallpapers and useful printables — ready for you to enjoy, absolutely free.</p>
+        <a class="primary-button" href="#discover">Explore the collection <span>→</span></a>
+        <div class="hero-note"><span class="sparkle">✳</span> Free to browse. Free to download.</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative digital download preview">
+        <div class="art-blob"></div>
+        <div class="paper paper-back"><span>little<br>moments</span><small>COLLECTED WITH CARE</small></div>
+        <div class="paper paper-front">
+          <div class="sun-mark">✳</div>
+          <div class="paper-title">Make room<br>for <i>wonder.</i></div>
+          <div class="paper-rule"></div>
+          <small>A FREE PRINTABLE FROM PIXORA</small>
+        </div>
+        <div class="floating-tag tag-one">✦ made to inspire</div>
+        <div class="floating-tag tag-two">FREE ↓</div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Site benefits">
+      <div><span>✳</span> Always free</div><div><span>◇</span> Easy downloads</div><div><span>♡</span> Curated with care</div>
+    </section>
+
+    <section class="section categories-section" id="categories">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIND YOUR NEXT FAVORITE</p><h2>Browse by category</h2></div>
+        <p>A little something for every kind of day.</p>
+      </div>
+      <div class="category-list" id="categoryList">
+        <button class="category-chip active" data-category="All">All downloads</button>
+        <button class="category-chip" data-category="Printables">Printables</button>
+        <button class="category-chip" data-category="Wallpapers">Wallpapers</button>
+        <button class="category-chip" data-category="Islamic">Islamic</button>
+        <button class="category-chip" data-category="Templates">Templates</button>
+      </div>
+    </section>
+
+    <section class="section products-section" id="discover">
+      <div class="section-heading products-heading">
+        <div><p class="eyebrow">THE FREE DOWNLOAD EDIT</p><h2>Made for your everyday</h2></div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search downloads..." aria-label="Search downloads"></label>
+      </div>
+
+      <!-- Ad placement: insert your approved ad network code here after your site is accepted.
+           Do not ask visitors to click ads. Keep ads away from download buttons. -->
+      <div class="ad-slot" aria-label="Advertisement space"><span>ADVERTISEMENT</span><div>Your ad space</div></div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="Printables" data-title="Daily intention planner">
+          <button class="product-image image-planner" data-open="planner" aria-label="View Daily Intention Planner"><span class="mockup-label">A FRESH START</span><span class="mockup-big">today<br><i>is yours.</i></span><span class="mockup-foot">DAILY INTENTION PLANNER</span></button>
+          <div class="product-info"><div><p class="product-category">PRINTABLES</p><h3>Daily Intention Planner</h3></div><span class="free-pill">FREE</span></div>
+          <button class="text-link" data-open="planner">View details <span>↗</span></button>
+        </article>
+        <article class="product-card" data-category="Wallpapers" data-title="Olive Garden Wallpaper">
+          <button class="product-image image-wallpaper" data-open="wallpaper" aria-label="View Olive Garden Wallpaper"><span class="wallpaper-sun"></span><span class="wallpaper-leaf leaf-a"></span><span class="wallpaper-leaf leaf-b"></span><span class="wallpaper-caption">slow down<br><i>and bloom.</i></span></button>
+          <div class="product-info"><div><p class="product-category">WALLPAPERS</p><h3>Olive Garden Wallpaper</h3></div><span class="free-pill">FREE</span></div>
+          <button class="text-link" data-open="wallpaper">View details <span>↗</span></button>
+        </article>
+        <article class="product-card" data-category="Islamic" data-title="Daily Reflection Cards">
+          <button class="product-image image-reflection" data-open="reflection" aria-label="View Daily Reflection Cards"><span class="reflection-mark">✳</span><span class="reflection-title">Pause.<br>Reflect.<br><i>Be grateful.</i></span><span class="reflection-foot">A MOMENT FOR THE HEART</span></button>
+          <div class="product-info"><div><p class="product-category">ISLAMIC</p><h3>Daily Reflection Cards</h3></div><span class="free-pill">FREE</span></div>
+          <button class="text-link" data-open="reflection">View details <span>↗</span></button>
+        </article>
+        <article class="product-card" data-category="Templates" data-title="Simple Social Media Kit">
+          <button class="product-image image-social" data-open="social" aria-label="View Simple Social Media Kit"><span class="social-top">THE CREATOR EDIT</span><span class="social-box box-a">hello<br><i>there.</i></span><span class="social-box box-b">MAKE<br>IT SIMPLE</span><span class="social-bottom">SOCIAL MEDIA TEMPLATE</span></button>
+          <div class="product-info"><div><p class="product-category">TEMPLATES</p><h3>Simple Social Media Kit</h3></div><span class="free-pill">FREE</span></div>
+          <button class="text-link" data-open="social">View details <span>↗</span></button>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No downloads found. Try another search.</p>
+      <div class="center-cta"><span>✳</span><p>New little finds are added regularly.</p></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-mark">p.</div>
+      <div><p class="eyebrow">A NOTE FROM PIXORA</p><h2>Inspiration should be<br><em>within everyone's reach.</em></h2><p>Pixora is a growing collection of useful and lovely digital resources. Browse, find something you love, and enjoy it for free.</p></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#">pixora<span>.</span></a>
+    <p>Discover. Download. Enjoy.</p>
+    <div class="footer-links"><a href="#about">About</a><a href="mailto:hello@example.com">Contact</a><a href="privacy.html">Privacy</a></div>
+    <small>© <span id="year"></span> Pixora. Please check each item's usage terms before sharing or reusing.</small>
+  </footer>
+
+  <dialog class="details-dialog" id="detailsDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Close details">×</button>
+    <div class="dialog-preview" id="dialogPreview"></div>
+    <div class="dialog-copy"><p class="eyebrow" id="dialogCategory">FREE DOWNLOAD</p><h2 id="dialogTitle">Download title</h2><p id="dialogDescription">A useful free resource from Pixora.</p><p class="download-note">Free to download. Please respect the creator's usage terms.</p><a class="primary-button download-button" id="downloadButton" href="#" download>Download for free <span>↓</span></a><p class="download-help" id="downloadHelp">Add your file link in script.js to activate this download.</p></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
